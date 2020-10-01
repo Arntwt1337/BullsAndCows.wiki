@@ -29,13 +29,15 @@
 **save()** сохраняет результат игры с помощью fstream.
 
 ***
+
 ### Тесты
 Тесты направлены на выявление ошибок и проверку функций **bulls_calc()** и **cows_calc()**.
 
 Тесты проверяют вывод функций при разных условиях.
 
 ***
-###Ветки
+
+### Ветки
 
 Ветвление в проекте велось по задачам.
 
@@ -49,7 +51,7 @@
 
 ***
 
-###Makefile
+### Makefile
 
 Makefile написан на зависимостях и исключает пересборку проекта.
 
@@ -58,10 +60,11 @@ Makefile написан на зависимостях и исключает пе
 Также можно запустить тесты и программу, а также удалить артефакты сборки (clear).
 
 ***
-###Travis CI
 
-[![Build Status](https://travis-ci.org/Arntwt1337/BullsAndCows.svg?branch=master)](https://travis-ci.org/Arntwt1337/BullsAndCows)
+### Travis CI
 
 В Travis CI происходит сборка проекта и тестов. 
 
 Для запуска тестов был написан скрипт googleTest.sh. Он устанавливает gtest на виртуальную машину в Travis CI.
+
+[![Build Status](https://travis-ci.org/Arntwt1337/BullsAndCows.svg?branch=master)](https://travis-ci.org/Arntwt1337/BullsAndCows)
